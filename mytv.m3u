@@ -13,8 +13,6 @@ http://cdn6.123.rr.kg/163189/chu
 http://cdn3.123.rr.kg/stream/live/tvbxh/
 #EXTINF:-1 tvg-name="TVB星河2" tvg-logo="https://logo.catvod.com/TVB星河2.png" group-title="juli-港澳频道",TVB星河2
 http://cdn6.123.rr.kg/163189/tvbxh
-#EXTINF:-1 tvg-name="TVB星河3" tvg-logo="https://logo.catvod.com/TVB星河3.png" group-title="juli-港澳频道",TVB星河3
-http://cdn10.123.rr.kg/163189/xinghe/
 #EXTINF:-1 tvg-name="华丽翡翠台1" tvg-logo="https://logo.catvod.com/华丽翡翠台1.png" group-title="juli-港澳频道",华丽翡翠台1
 http://cdn6.123.rr.kg/163189/hlfct
 #EXTINF:-1 tvg-name="华丽翡翠台2" tvg-logo="https://logo.catvod.com/华丽翡翠台2.png" group-title="juli-港澳频道",华丽翡翠台2
@@ -27,12 +25,8 @@ http://cdn6.123.rr.kg/163189/tvbd
 http://cdn6.123.rr.kg/163189/fct
 #EXTINF:-1 tvg-name="翡翠台(字幕)" tvg-logo="https://logo.catvod.com/翡翠台(字幕).png" group-title="juli-港澳频道",翡翠台(字幕)
 http://cdn3.123.rr.kg/stream/tvb/fct/
-#EXTINF:-1 tvg-name="翡翠台4K(字幕)" tvg-logo="https://logo.catvod.com/翡翠台4K(字幕).png" group-title="juli-港澳频道",翡翠台4K(字幕)
-http://o11.163189.xyz/stream/tvb/fct4k/
 #EXTINF:-1 tvg-name="天映频道" tvg-logo="https://logo.catvod.com/天映频道.png" group-title="juli-港澳频道",天映频道
 http://cdn3.123.rr.kg/stream/live/typd/
-#EXTINF:-1 tvg-name="天映新加坡" tvg-logo="https://logo.catvod.com/天映新加坡.png" group-title="juli-港澳频道",天映新加坡
-http://cdn10.123.rr.kg/163189/typd/
 #EXTINF:-1 tvg-name="AOD" tvg-logo="https://logo.catvod.com/AOD.png" group-title="juli-港澳频道",AOD
 http://cdn3.123.rr.kg/stream/live/aod/
 #EXTINF:-1 tvg-name="欢喜台" tvg-logo="https://logo.catvod.com/欢喜台.png" group-title="juli-港澳频道",欢喜台
@@ -41,8 +35,6 @@ http://cdn3.123.rr.kg/stream/live/hxt/
 http://cdn3.123.rr.kg/stream/live/iqiyi/
 #EXTINF:-1 tvg-name="天映经典台" tvg-logo="https://logo.catvod.com/天映经典台.png" group-title="juli-港澳频道",天映经典台
 http://cdn3.123.rr.kg/stream/live/ccm/
-#EXTINF:-1 tvg-name="天映经典台2" tvg-logo="https://logo.catvod.com/天映经典台2.png" group-title="juli-港澳频道",天映经典台2
-http://cdn10.123.rr.kg/163189/ccm/
 #EXTINF:-1 tvg-name="TVB1" tvg-logo="https://logo.catvod.com/TVB1.png" group-title="juli-港澳频道",TVB1
 http://cdn6.123.rr.kg/163189/tvb1
 #EXTINF:-1 tvg-name="TVBJ1" tvg-logo="https://logo.catvod.com/TVBJ1.png" group-title="juli-港澳频道",TVBJ1
@@ -53,6 +45,8 @@ http://cdn3.123.rr.kg/stream/tvb/tvbp/
 http://cdn6.123.rr.kg/163189/wxxw
 #EXTINF:-1 tvg-name="无线新闻台2" tvg-logo="https://logo.catvod.com/无线新闻台2.png" group-title="juli-港澳频道",无线新闻台2
 http://cdn6.123.rr.kg/163189/wxxwt
+#EXTINF:-1 tvg-name="明珠台(字幕)" tvg-logo="https://logo.catvod.com/明珠台(字幕).png" group-title="juli-港澳频道",明珠台(字幕)
+http://cdn3.123.rr.kg/stream/tvb/mzt/
 #EXTINF:-1 tvg-name="TVB娱乐新闻台" tvg-logo="https://logo.catvod.com/TVB娱乐新闻台.png" group-title="juli-港澳频道",TVB娱乐新闻台
 http://cdn6.123.rr.kg/163189/ylxw
 #EXTINF:-1 tvg-name="TVB亚洲武侠" tvg-logo="https://logo.catvod.com/TVB亚洲武侠.png" group-title="juli-港澳频道",TVB亚洲武侠
@@ -209,8 +203,6 @@ http://cdn8.123.rr.kg/163189/lhxj
 http://cdn8.123.rr.kg/163189/lhyp
 #EXTINF:-1 tvg-name="龙华卡通" tvg-logo="https://logo.catvod.com/龙华卡通.png" group-title="juli-台湾频道",龙华卡通
 http://cdn8.123.rr.kg/163189/lhkt
-#EXTINF:-1 tvg-name="龙祥时代" tvg-logo="https://logo.catvod.com/龙祥时代.png" group-title="juli-台湾频道",龙祥时代
-https://smt.1678520.xyz/163189/lxsd
 #EXTINF:-1 tvg-name="八度空间B" tvg-logo="https://logo.catvod.com/八度空间B.png" group-title="juli-CDN频道",八度空间B
 https://cdn.qd.je/163189.php?id=8tv
 #EXTINF:-1 tvg-name="CH8B" tvg-logo="https://logo.catvod.com/CH8B.png" group-title="juli-CDN频道",CH8B
@@ -221,12 +213,6 @@ https://cdn.qd.je/163189.php?id=ch5
 https://cdn.qd.je/163189.php?id=chu
 #EXTINF:-1 tvg-name="亚洲武侠B" tvg-logo="https://logo.catvod.com/亚洲武侠B.png" group-title="juli-CDN频道",亚洲武侠B
 https://cdn.qd.je/163189.php?id=yzwx
-#EXTINF:-1 tvg-name="TVB星河B" tvg-logo="https://logo.catvod.com/TVB星河B.png" group-title="juli-CDN频道",TVB星河B
-https://cdn.qd.je/163189.php?id=xinghe
-#EXTINF:-1 tvg-name="天映频道(新加坡)B" tvg-logo="https://logo.catvod.com/天映频道(新加坡)B.png" group-title="juli-CDN频道",天映频道(新加坡)B
-https://cdn.qd.je/163189.php?id=typd
-#EXTINF:-1 tvg-name="天映经典B" tvg-logo="https://logo.catvod.com/天映经典B.png" group-title="juli-CDN频道",天映经典B
-https://cdn.qd.je/163189.php?id=ccm
 #EXTINF:-1 tvg-name="华丽翡翠台(硬字幕)B" tvg-logo="https://logo.catvod.com/华丽翡翠台(硬字幕)B.png" group-title="juli-CDN频道",华丽翡翠台(硬字幕)B
 https://cdn.qd.je/163189.php?id=jade
 #EXTINF:-1 tvg-name="TVBj1B" tvg-logo="https://logo.catvod.com/TVBj1B.png" group-title="juli-CDN频道",TVBj1B
@@ -331,8 +317,12 @@ https://d1sq2slp9afh7o.cloudfront.net/smil:lead/chunklist_b2596000_slENG.m3u8
 https://d1sq2slp9afh7o.cloudfront.net/smil:roll/chunklist_b2596000_slENG.m3u8
 #EXTINF:-1 tvg-name="RTM Snap" tvg-logo="https://logo.catvod.com/RTM Snap.png" group-title="juli-CDN频道",RTM Snap
 https://d1sq2slp9afh7o.cloudfront.net/smil:snap/chunklist_b2596000_slENG.m3u8
-#EXTINF:-1 tvg-name="CCTV1" tvg-logo="https://logo.catvod.com/CCTV1.png" group-title="juli-央卫D",CCTV-1综合D
-http://104.152.209.49:8181/720p/cctv1.m3u8
+#EXTINF:-1 tvg-name="凤凰中文D" tvg-logo="https://logo.catvod.com/凤凰中文D.png" group-title="juli-央卫D",凤凰中文D
+http://bobohome.ignorelist.com:20247/fengshows?id=2.m3u8
+#EXTINF:-1 tvg-name="凤凰资讯D" tvg-logo="https://logo.catvod.com/凤凰资讯D.png" group-title="juli-央卫D",凤凰资讯D
+http://bobohome.ignorelist.com:20247/fengshows?id=1.m3u8
+#EXTINF:-1 tvg-name="凤凰香港D" tvg-logo="https://logo.catvod.com/凤凰香港D.png" group-title="juli-央卫D",凤凰香港D
+http://bobohome.ignorelist.com:20247/fengshows?id=3.m3u8
 #EXTINF:-1 tvg-name="CCTV2" tvg-logo="https://logo.catvod.com/CCTV2.png" group-title="juli-央卫D",CCTV-2财经D
 http://104.152.209.49:8181/720p/cctv2.m3u8
 #EXTINF:-1 tvg-name="CCTV3" tvg-logo="https://logo.catvod.com/CCTV3.png" group-title="juli-央卫D",CCTV-3综艺D
@@ -349,8 +339,6 @@ http://104.152.209.49:8181/720p/cctv7.m3u8
 http://104.152.209.49:8181/720p/cctv8.m3u8
 #EXTINF:-1 tvg-name="CCTV9" tvg-logo="https://logo.catvod.com/CCTV9.png" group-title="juli-央卫D",CCTV-9纪录D
 http://104.152.209.49:8181/720p/cctv9.m3u8
-#EXTINF:-1 tvg-name="CCTV10" tvg-logo="https://logo.catvod.com/CCTV10.png" group-title="juli-央卫D",CCTV-10科教D
-http://104.152.209.49:8181/720p/cctv10.m3u8
 #EXTINF:-1 tvg-name="CCTV11" tvg-logo="https://logo.catvod.com/CCTV11.png" group-title="juli-央卫D",CCTV-11戏曲D
 http://104.152.209.49:8181/720p/cctv11.m3u8
 #EXTINF:-1 tvg-name="CCTV12" tvg-logo="https://logo.catvod.com/CCTV12.png" group-title="juli-央卫D",CCTV-12社会与法D
@@ -375,14 +363,12 @@ http://104.152.209.49:8181/720p/cctv8k.m3u8
 http://104.152.209.49:8181/720p/dyjc.m3u8
 #EXTINF:-1 tvg-name="CCTV-风云剧场D" tvg-logo="https://logo.catvod.com/CCTV-风云剧场D.png" group-title="juli-央卫D",CCTV-风云剧场D
 http://104.152.209.49:8181/720p/fyjc.m3u8
-#EXTINF:-1 tvg-name="CCTV-怀旧剧场D" tvg-logo="https://logo.catvod.com/CCTV-怀旧剧场D.png" group-title="juli-央卫D",CCTV-怀旧剧场D
-http://104.152.209.49:8181/720p/hjjc.m3u8
+#EXTINF:-1 tvg-name="CCTV-兵器科技D" tvg-logo="https://logo.catvod.com/CCTV-兵器科技D.png" group-title="juli-央卫D",CCTV-兵器科技D
+http://104.152.209.49:8181/720p/gfjs.m3u8
 #EXTINF:-1 tvg-name="CCTV-女性时尚D" tvg-logo="https://logo.catvod.com/CCTV-女性时尚D.png" group-title="juli-央卫D",CCTV-女性时尚D
 http://104.152.209.49:8181/720p/nxss.m3u8
 #EXTINF:-1 tvg-name="CCTV-世界地理D" tvg-logo="https://logo.catvod.com/CCTV-世界地理D.png" group-title="juli-央卫D",CCTV-世界地理D
 http://104.152.209.49:8181/720p/sjdl.m3u8
-#EXTINF:-1 tvg-name="CCTV-卫生健康D" tvg-logo="https://logo.catvod.com/CCTV-卫生健康D.png" group-title="juli-央卫D",CCTV-卫生健康D
-http://104.152.209.49:8181/720p/wsjk.m3u8
 #EXTINF:-1 tvg-name="CCTV-央视文化精品D" tvg-logo="https://logo.catvod.com/CCTV-央视文化精品D.png" group-title="juli-央卫D",CCTV-央视文化精品D
 http://104.152.209.49:8181/720p/ysjp.m3u8
 #EXTINF:-1 tvg-name="CCTV-风云音乐D" tvg-logo="https://logo.catvod.com/CCTV-风云音乐D.png" group-title="juli-央卫D",CCTV-风云音乐D
@@ -399,10 +385,6 @@ http://104.152.209.49:8181/720p/cwjd.m3u8
 http://104.152.209.49:8181/720p/hnws.m3u8
 #EXTINF:-1 tvg-name="河北卫视D" tvg-logo="https://logo.catvod.com/河北卫视D.png" group-title="juli-央卫D",河北卫视D
 http://104.152.209.49:8181/720p/hews.m3u8
-#EXTINF:-1 tvg-name="山东卫视D" tvg-logo="https://logo.catvod.com/山东卫视D.png" group-title="juli-央卫D",山东卫视D
-http://104.152.209.49:8181/720p/sdws.m3u8
-#EXTINF:-1 tvg-name="天津卫视D" tvg-logo="https://logo.catvod.com/天津卫视D.png" group-title="juli-央卫D",天津卫视D
-http://104.152.209.49:8181/720p/tjws.m3u8
 #EXTINF:-1 tvg-name="安徽卫视D" tvg-logo="https://logo.catvod.com/安徽卫视D.png" group-title="juli-央卫D",安徽卫视D
 http://104.152.209.49:8181/720p/ahws.m3u8
 #EXTINF:-1 tvg-name="北京卫视D" tvg-logo="https://logo.catvod.com/北京卫视D.png" group-title="juli-央卫D",北京卫视D
@@ -415,6 +397,8 @@ http://104.152.209.49:8181/720p/gdws.m3u8
 http://104.152.209.49:8181/720p/haws.m3u8
 #EXTINF:-1 tvg-name="江苏卫视D" tvg-logo="https://logo.catvod.com/江苏卫视D.png" group-title="juli-央卫D",江苏卫视D
 http://104.152.209.49:8181/720p/jsws.m3u8
+#EXTINF:-1 tvg-name="深圳卫视D" tvg-logo="https://logo.catvod.com/深圳卫视D.png" group-title="juli-央卫D",深圳卫视D
+http://104.152.209.49:8181/720p/szws.m3u8
 #EXTINF:-1 tvg-name="浙江卫视D" tvg-logo="https://logo.catvod.com/浙江卫视D.png" group-title="juli-央卫D",浙江卫视D
 http://104.152.209.49:8181/720p/zjws.m3u8
 #EXTINF:-1 tvg-name="翡翠台" group-title="Mytv-mytv",翡翠台4K(字幕)
@@ -469,6 +453,8 @@ https://cdn.qd.je/163189/tvbd
 https://cdn.qd.je/163189/fct
 #EXTINF:-1 tvg-name="翡翠台" group-title="Mytv-mytv",翡翠台(字幕)
 https://cdn.qd.je/163189/fct2
+#EXTINF:-1 tvg-name="明珠台" group-title="Mytv-mytv",明珠台(字幕)
+https://cdn.qd.je/163189/mzt
 #EXTINF:-1 tvg-name="无线新闻" group-title="Mytv-mytv",无线新闻台
 https://cdn.qd.je/163189/wxxw
 #EXTINF:-1 tvg-name="广东珠江" group-title="Mytv-mytv",广东珠江
@@ -511,12 +497,6 @@ https://cdn.qd.je/163189/tvbxh
 https://cdn.qd.je/163189/hxws
 #EXTINF:-1 tvg-name="海峡卫视" group-title="Mytv-mytv",海峡卫视
 https://cdn.qd.je/163189/hxws2
-#EXTINF:-1 tvg-name="TVB星河" group-title="Mytv-mytv",TVB星河
-https://cdn.qd.je/163189/xinghe
-#EXTINF:-1 tvg-name="天映新加坡" group-title="Mytv-mytv",天映新加坡
-https://cdn.qd.je/163189/typd
-#EXTINF:-1 tvg-name="天映经典" group-title="Mytv-mytv",天映经典
-https://cdn.qd.je/163189/ccm
 #EXTINF:-1 tvg-name="TVB Jade HD" group-title="Mytv-mytv",华丽翡翠台
 https://cdn.qd.je/163189/hlt
 #EXTINF:-1 tvg-name="TVB Jade HD" group-title="Mytv-mytv",华丽翡翠台(硬字幕)
